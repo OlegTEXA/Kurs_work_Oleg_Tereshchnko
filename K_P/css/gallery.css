@@ -1,0 +1,209 @@
+
+.gallery-section {
+    padding: 80px 2rem;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.gallery-title {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    font-weight: 800;
+}
+
+.gallery-description {
+    font-size: 1.2rem;
+    margin-bottom: 4rem;
+    opacity: 0.9;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+.flex-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 35px; 
+    justify-content: center;
+    max-width: 1600px; 
+    margin: 0 auto;
+}
+
+
+.gallery-item {
+    flex: 0 1 calc(33.333% - 30px); 
+    min-width: 350px; 
+    
+
+    aspect-ratio: 1 / 1; 
+    
+
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(12px);
+    border-radius: 30px; 
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275), background 0.3s ease;
+}
+
+
+.gallery-item a {
+    text-decoration: none;
+    color: inherit;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+}
+
+
+.gallery-item img {
+    width: 100%;
+    height: 50%;  /* 60% стандарт */      
+    object-fit: contain; 
+    background: rgba(0, 0, 0, 0.2); 
+    padding: 0.5px;       
+    opacity: 1;
+}
+
+.item-content {
+    padding: 9px;
+    height: 50%;/* 40% стандарт */ 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: left;
+}
+
+.item-content h3 {
+
+    color: #ffd700; 
+    font-size: 1.6rem;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.item-content p {
+    font-size: 1rem;
+    line-height: 1.4;
+    opacity: 0.9;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+
+.gallery-item:hover {
+    transform: scale(1.03) translateY(-10px);
+    background: rgba(255, 255, 255, 0.18);
+    border-color: rgba(255, 255, 255, 0.4);
+}
+
+.gallery-item:hover img {
+    opacity: 1;
+    transform: scale(1.05); 
+}
+
+/*  */
+
+
+
+
+@media (max-width: 1150px) {
+    .gallery-item {
+        flex: 0 1 calc(50% - 30px);
+    }
+    .gallery-title { font-size: 2.5rem; }
+}
+
+
+@media (max-width: 768px) {
+    .gallery-section { padding: 40px 1rem; }
+    
+    .flex-gallery { gap: 20px; }
+    
+    .gallery-item {
+        flex: 0 1 100%;
+        min-width: unset;
+        aspect-ratio: 1 / 1; /* Залишаємо квадратною на мобільних */
+        border-radius: 25px;
+    }
+    
+    .item-content h3 { font-size: 1.2rem; }
+    .gallery-title { font-size: 2rem; }
+}
+
+
+.modal {
+    display: none; 
+    position: fixed;
+    z-index: 1000;
+    padding-top: 50px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.9); 
+    backdrop-filter: blur(15px); 
+}
+
+.modal-content {
+    margin: auto;
+    display: block;
+    max-width: 90%;
+    max-height: 80vh;
+    border-radius: 20px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+    animation: zoomIn 0.5s ease; 
+}
+
+
+#caption {
+    text-align: center;
+    color: white;
+    padding: 20px;
+    max-width: 80%;
+    margin: 0 auto;
+    background: rgba(0, 0, 0, 0.3); 
+    backdrop-filter: blur(5px);
+    border-radius: 20px;
+    margin-top: 15px;
+}
+#caption h3 {
+    margin: 0;
+    font-size: 1.8rem;
+}
+
+#caption p {
+    margin-top: 10px;
+    line-height: 1.6;
+}
+/* Кнопка ЗСУ позначеня хрест  */
+.close-modal {
+    position: absolute;
+    top: 20px;
+    right: 35px;
+    color: #fff;
+    font-size: 50px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.close-modal:hover {
+    color: #ffd700;
+}
+
+/* Анімація */
+@keyframes zoomIn {
+    from { transform: scale(0.7); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}

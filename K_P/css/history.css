@@ -1,0 +1,96 @@
+/* Hero Section параметри збережені */
+.iot-hero {
+    padding: 120px 2rem 80px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 80vh;
+}
+
+.hero-content {
+    max-width: 1000px; 
+    width: 100%;
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    line-height: 1.1;
+    text-align: center;
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    opacity: 0.9;
+    text-align: center;
+}
+
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    margin-bottom: 2rem;
+}
+
+.iot-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.iot-table th, .iot-table td {
+    padding: 1.2rem;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.iot-table th {
+    background: rgba(0, 0, 0, 0.1);
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+}
+
+.period {
+    color: #ffd700; 
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.hero-actions {
+    display: flex;
+    justify-content: center;
+}
+
+.btn-primar {
+    background: rgba(255, 255, 255, 0.1);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+.btn-primar a {
+    text-decoration:none;
+    color: white;
+    width: 100%;
+    height: 100%;
+    padding: 0.75rem 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+}
+
+.btn-primar:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}

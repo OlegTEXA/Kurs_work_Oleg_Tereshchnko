@@ -1,0 +1,66 @@
+
+    .unified-section {
+        min-height: 100vh;
+        padding: 30px 20px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 40px; /* Відступ між картками */
+        font-family: 'Segoe UI', sans-serif;
+        color: white;
+    }
+
+
+    .glass-card {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(15px);
+        border-radius: 55px; 
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        padding: 40px;
+        width: 100%;
+        text-align: center;
+    }
+
+    .pipa-container { max-width: 700px; }
+    .contact-container { max-width: 1000px; } 
+
+
+    .hero-title { font-size: 2.8rem; margin-bottom: 5px; font-weight: 600; }
+    .hero-subtitle { font-size: 1.1rem; opacity: 0.8; margin-bottom: 30px; }
+
+
+    .accent-title { color: #ffd700; margin-bottom: 20px; font-size: 1.4rem; }
+    .custom-list { list-style: none; padding: 0; text-align: left; }
+    .custom-list li { 
+        padding: 12px; 
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1); 
+        display: flex; gap: 15px;
+    }
+
+
+    .dot { color: #ffd700; font-weight: bold; }
+
+
+    .table-wrapper { overflow-x: auto; width: 100%; }
+    .unified-table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+    .unified-table th { 
+        background: rgba(0,0,0,0.1); 
+        padding: 15px; 
+        font-size: 0.8rem; 
+        text-transform: uppercase; 
+    }
+    .unified-table td { padding: 20px 16px; border-bottom: 1px solid rgba(255,255,255,0.1); text-align: left; }
+    .unified-table a { color: #ffd700; text-decoration: none; }
+
+
+    @media (max-width: 800px) {
+        .glass-card { padding: 30px 20px; border-radius: 35px; }
+        .hero-title { font-size: 2rem; }
+        
+    
+        .unified-table thead { display: none; }
+        .unified-table tr { display: block; margin-bottom: 20px; border-bottom: 2px solid rgba(255,255,255,0.2); }
+        .unified-table td { display: block; text-align: center; padding: 10px; }
+    }
